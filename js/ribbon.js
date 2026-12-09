@@ -28,7 +28,7 @@ function wrapText(ctx,text,x,y,maxWidth,lineHeight){
  ctx.fillText(line,x,y);
 }
 function makeTexture(project,image){
- const c=document.createElement('canvas');c.width=720;c.height=900;const ctx=c.getContext('2d);
+ const c=document.createElement('canvas');c.width=720;c.height=900;const ctx=c.getContext('2d');
  const ratio=Math.max(720/image.width,690/image.height),iw=image.width*ratio,ih=image.height*ratio;
  ctx.fillStyle='#171a1f';ctx.fillRect(0,0,720,900);ctx.drawImage(image,(720-iw)/2,(690-ih)/2,iw,ih);
  const gradient=ctx.createLinearGradient(0,540,0,900);gradient.addColorStop(0,'rgba(8,9,11,0)');gradient.addColorStop(.45,'rgba(8,9,11,.78)');gradient.addColorStop(1,'rgba(8,9,11,.98)');

@@ -23,14 +23,15 @@ varying vec2 vUv; varying float vDepth; varying float vSlope;
 void main(){
  vUv=uv;
  vec3 p=position;
- float q=(p.x/uHalfW)*1.15-.2;
+ float worldX=p.x+modelMatrix[3].x;
+ float q=(worldX/uHalfW)*1.15-.2;
  float g=exp(-q*q);
  float shape=sin(3.14159265*q)*g;
  float deriv=(3.14159265*cos(3.14159265*q)-2.0*q*sin(3.14159265*q))*g;
  float bank=-.16*deriv/3.14159265;
  float yy=p.y*cos(bank)-p.z*sin(bank);
  float zz=p.y*sin(bank)+p.z*cos(bank);
- float s=clamp(p.x/uHalfW,-1.0,1.0);
+ float s=clamp(worldX/uHalfW,-1.0,1.0);
  zz+=-uD*shape-.12*uHalfW*s*(1.5-.5*s*s);
  p.y=yy;p.z=zz;
  vDepth=shape;vSlope=deriv;

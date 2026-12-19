@@ -32,8 +32,8 @@ function makeTexture(project,image){
  const ratio=Math.max(720/image.width,690/image.height),iw=image.width*ratio,ih=image.height*ratio;
  ctx.fillStyle='#171a1f';ctx.fillRect(0,0,720,900);ctx.drawImage(image,(720-iw)/2,(690-ih)/2,iw,ih);
  const gradient=ctx.createLinearGradient(0,540,0,900);gradient.addColorStop(0,'rgba(8,9,11,0)');gradient.addColorStop(.45,'rgba(8,9,11,.78)');gradient.addColorStop(1,'rgba(8,9,11,.98)');
- ctx.fillStyle=gradient;ctx.fillRect(0,520,720,380);ctx.fillStyle='#d8ff72';ctx.font='500 20px monospace';ctx.fillText(project.category,42,770);
- ctx.fillStyle='#f5f3ed';ctx.font='600 34px Arial';wrapText(ctx,project.title,42,820,630,42);
+ ctx.fillStyle=gradient;ctx.fillRect(0,520,720,380);ctx.fillStyle='#d9bfc0';ctx.font='500 20px monospace';ctx.fillText(project.category,42,770);
+ ctx.fillStyle='#ede3da';ctx.font='600 34px Arial';wrapText(ctx,project.title,42,820,630,42);
  ctx.fillStyle='rgba(255,255,255,.55)';ctx.font='16px monospace';ctx.fillText(String(projects.indexOf(project)+1).padStart(2,'0')+' / 06',42,875);
  const texture=new THREE.CanvasTexture(c);texture.colorSpace=THREE.SRGBColorSpace;return texture;
 }

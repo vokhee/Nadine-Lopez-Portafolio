@@ -1,10 +1,11 @@
+const ASSET_BASE='/Nadine-Lopez-Portafolio/img/';
 const projects=[
-{image:'img/latas-pom.jpeg',category:'PACKAGING',title:'POM · Bebida de granada'},
-{image:'img/Lata de te.png',category:'PACKAGING',title:'Botánico · Té herbal'},
-{image:'img/jabon-verde-natural.jpeg',category:'PACKAGING',title:'Verde Natural · Rosa mosqueta'},
-{image:'img/logo rutamaya-04.png',category:'IDENTIDAD VISUAL',title:'Ruta Maya · Honduras'},
-{image:'img/pintar-con-luz.jpeg',category:'FOTOGRAFÍA',title:'Pintar con luz'},
-{image:'img/chica-verano.jpeg',category:'FOTOGRAFÍA',title:'Retrato · Verano'}];
+{image:ASSET_BASE+'latas-pom.jpeg?v=2',category:'PACKAGING',title:'POM · Bebida de granada'},
+{image:ASSET_BASE+'Lata%20de%20te.png?v=2',category:'PACKAGING',title:'Botánico · Té herbal'},
+{image:ASSET_BASE+'jabon-verde-natural.jpeg?v=2',category:'PACKAGING',title:'Verde Natural · Rosa mosqueta'},
+{image:ASSET_BASE+'logo%20rutamaya-04.png?v=2',category:'IDENTIDAD VISUAL',title:'Ruta Maya · Honduras'},
+{image:ASSET_BASE+'pintar-con-luz.jpeg?v=2',category:'FOTOGRAFÍA',title:'Pintar con luz'},
+{image:ASSET_BASE+'chica-verano.jpeg?v=2',category:'FOTOGRAFÍA',title:'Retrato · Verano'}];
 const stage=document.querySelector('#ribbon-stage');
 const track=document.querySelector('#ribbon-track');
 const currentLabel=document.querySelector('#current-index');
@@ -14,7 +15,7 @@ let active=0,dragging=false,startX=0,lastX=0;
 const cards=projects.map((project,index)=>{
  const card=document.createElement('button');
  card.type='button';card.className='ribbon-card';card.setAttribute('aria-label',project.title);
- card.innerHTML='<img src="'+project.image+'" alt="'+project.title.replace(/"/g,'&quot;')+'" loading="lazy"><span class="ribbon-card-shade"></span><span class="ribbon-card-number">'+String(index+1).padStart(2,'0')+' / 06</span>';
+ card.innerHTML='<img src="'+project.image+'" alt="'+project.title.replace(/"/g,'&quot;')+'" loading="eager" decoding="async"><span class="ribbon-card-shade"></span><span class="ribbon-card-number">'+String(index+1).padStart(2,'0')+' / 06</span>';
  card.addEventListener('click',()=>goTo(index));
  track.appendChild(card);return card;
 });

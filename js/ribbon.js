@@ -1,10 +1,10 @@
 const projects=[
-{image:'img/pom.jpg',category:'PACKAGING',title:'POM · Bebida de granada'},
-{image:'img/botanico.jpg',category:'PACKAGING',title:'Botánico · Té herbal'},
-{image:'img/verde-natural.jpg',category:'PACKAGING',title:'Verde Natural · Rosa mosqueta'},
-{image:'img/ruta-maya.jpg',category:'IDENTIDAD VISUAL',title:'Ruta Maya · Honduras'},
-{image:'img/pintar-con-luz.jpg',category:'FOTOGRAFÍA',title:'Pintar con luz'},
-{image:'img/chica-verano.jpg',category:'FOTOGRAFÍA',title:'Retrato · Verano'}];
+{image:'img/latas-pom.jpeg',category:'PACKAGING',title:'POM · Bebida de granada'},
+{image:'img/Lata de te.png',category:'PACKAGING',title:'Botánico · Té herbal'},
+{image:'img/jabon-verde-natural.jpeg',category:'PACKAGING',title:'Verde Natural · Rosa mosqueta'},
+{image:'img/logo rutamaya-04.png',category:'IDENTIDAD VISUAL',title:'Ruta Maya · Honduras'},
+{image:'img/pintar-con-luz.jpeg',category:'FOTOGRAFÍA',title:'Pintar con luz'},
+{image:'img/chica-verano.jpeg',category:'FOTOGRAFÍA',title:'Retrato · Verano'}];
 const stage=document.querySelector('#ribbon-stage');
 const track=document.querySelector('#ribbon-track');
 const currentLabel=document.querySelector('#current-index');
